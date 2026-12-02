@@ -1,0 +1,8 @@
+.practice-nav { display: flex; 
+flex-direction: column; 
+gap: 8px; }
+@media (min-width: 768px) {
+.practice-nav { 
+flex-direction: row; 
+justify-content: space-between;}
+}
