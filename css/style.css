@@ -37,13 +37,9 @@ header {padding: 16px;}
 section {padding: 16px;margin-bottom: 24px;}
 p {margin: 8px 0 16px;}
 /*adding flexbox and media*/
-.feature-section {display: flex; flex-direction: column; gap:20px}
-@media (min-width: 768px) {.feature-section {flex-direction: row;}} 
-.practice-nav { display: flex; 
-flex-direction: column; 
-gap: 8px; }
-@media (min-width: 1024px) {
-.practice-nav { 
-flex-direction: row; 
-justify-content: space-between;}
-}
+.nav {display: flex; flex-direction: column; gap: 8px;} 
+
+@media (min-width: 768px) {.nav {flex-direction: row; justify-content: space-between;}}
+@media (min-width: 1024px) {.nav {flex-direction: row; justify-content: space-between;}}
+
+@media (min-width: 768px) {.about-nav {flex-direction: row; justify-content: space-between;}}
