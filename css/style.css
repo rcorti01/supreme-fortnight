@@ -27,8 +27,6 @@ main {width: 960 px; margin: 30 px auto}
 .content-sizing,.border-sizing{width: 300px;padding:20px;border:5px solid black;background-color:lightblue;margin-bottom:10px}
 .content-sizing {box-sizing:content-box}
 .border-sizing {box-sizing:border-box}
-
-
 .card {transition:transform 0.3s ease;}
 :root {--primary-color: #ff6f61; --secondary-color: #4caf50; --font-family: 'Arial', sans-serif;}
 /*using padding -expands the blue area*/
@@ -43,13 +41,11 @@ header {padding: 16px;}
 section {padding: 16px;margin-bottom: 24px;}
 p {margin: 8px 0 16px;}
 /*adding flexbox and media*/
-@media (max-width:768px){.card-row{flex-direction:column;}}
+@media (min-width:768px){.card-row{flex-direction:column;}}
 body{background-color:lightblue;}
-@media(min-width:768px) {body{background-color:lightgreen;}}
+@media(min-width:768px) {body{background-color:#FFF8F0;}}
+.nav {display: flex; flex-direction: row; gap: 8px;} 
+.nav {display:flex; flex-direction: column; gap: 8px;}
 
-.nav {display: flex; flex-direction: column; gap: 8px;} 
-
-@media (min-width: 768px) {.nav {flex-direction: row; justify-content: space-between;}}
-@media (min-width: 1024px) {.nav {flex-direction: row; justify-content: space-between;}}
-
-@media (min-width: 768px) {.about-nav {flex-direction: row; justify-content: space-between;}}
+@media (min-width: 768px) {.nav {flex-direction: column; justify-content: space-between;}}
+@media (max-width: 1024px) {.nav {flex-direction: row; justify-content: space-between;}}
