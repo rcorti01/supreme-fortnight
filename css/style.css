@@ -49,3 +49,5 @@ body{background-color:lightblue;}
 
 @media (min-width: 768px) {.nav {flex-direction: column; justify-content: space-between;}}
 @media (max-width: 1024px) {.nav {flex-direction: row; justify-content: space-between;}}
+/*CSS styles for Button*/
+.button {background-color: #4CAF50; color: white; padding: 10px;}

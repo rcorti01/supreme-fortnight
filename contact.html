@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <title>Contact Us</title>
+
 </head>
 <body>
 <h1>We are ready whenever you are</h1>
@@ -16,11 +17,10 @@
 <li><a href="contact.html">Contact us</a></li>
 </ul>
 </nav>
-
-</body>
 </html>
 
-
+</body>
+<body>
 <header></header> <link rel="stylesheet" href="css/style.css"> 
 <link rel="stylesheet" href="js/script.js">
 </header>
@@ -46,12 +46,17 @@
 <option value="evening"> Evening</option> </select>
 <label for="quantity">number of attendee:</label>
 <input type="number" id="number of attendee" name="quantity" min="1" max="10">
-<form action="/signup" method="post"> <button type="submit">Sign Up</button>
+
 </form>
 </fieldset>
 </form>
 </ol>
-<button id="demo-btn">Click Me</button>
+<button onclick="showMessage()">Let's Get Started!</button>
+<script> 
+function showMessage() {
+ alert("We are excited to hear from YOU!  We will get back to you shortly.");}
+</script>
+
     <script src="js/script.js"></script>
 <footer>
 <p>&copy; 2026 Ultimate Riverbend Yoga Studio</p>
